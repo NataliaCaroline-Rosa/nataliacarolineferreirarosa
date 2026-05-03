@@ -1,0 +1,62 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+/* MENU */
+nav {
+    background-color: #6e6e6e; /* cinza médio */
+    padding: 15px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: white; /* fonte branca */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.ativo {
+    background-color: #444;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* SEÇÕES */
+section {
+    display: none;
+    padding: 40px;
+}
+
+.ativa {
+    display: block;
+}
+
+/* FORMULÁRIO */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+input, textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+button {
+    background-color: #6e6e6e;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}

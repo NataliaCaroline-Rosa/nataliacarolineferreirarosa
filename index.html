@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#" onclick="mostrarSecao('sobre', this)">Sobre</a></li>
+        <li><a href="#" onclick="mostrarSecao('formacao', this)">Formação</a></li>
+        <li><a href="#" onclick="mostrarSecao('portfolio', this)">Portfólio</a></li>
+        <li><a href="#" onclick="mostrarSecao('contato', this)">Contato</a></li>
+    </ul>
+</nav>
+
+<!-- SOBRE -->
+<section id="sobre">
+    <h1>Sobre mim</h1>
+
+    <p>
+        Meu nome é Natalia Caroline Ferreira Rosa, tenho 29 anos e moro na cidade de Hortolândia/SP. 
+        Atualmente curso tecnólogo de ciências de dados na Uninter mas já possuo um bacharel em administração de empresas.
+    </p>
+
+    <br>
+
+    <p> 
+        Como profissional atuo na área de BackOffice a mais de 5 anos, realizando a gestão de SLA e relatórios gerencias. 
+        E iniciei meus estudos na área de dados com a intenção de aplicar meus conhecimentos para otimizar processos e apoiar 
+        em decisões estratégicas. 
+     </p>
+
+    <br>
+
+    <p> 
+        Já no meu lado pessoal prefiro me desligar de qualquer estresse da vida profissional, adoro viajar mesmo que seja apenas 
+        um batue volta.
+        Tenho preferências por destinos que tenham praia, andar na beira do mar alivia qualquer estresse. 
+        Além disso não abro mão dos almoços em família, principalmente aos domingos.
+    </p>
+</section>
+
+<!-- FORMAÇÃO -->
+<section id="formacao">
+    <h1>Formação</h1>
+
+    <p><strong>Bacharelado em Administração</strong></p>
+    <p>Anhanguera Educacional</p>
+    <p>Início: 02/2015</p>
+    <p>Conclusão: 12/2018</p>
+
+    <br>
+
+    <p><strong>Tecnólogo em Ciências de Dados</strong></p>
+    <p>Uninter Centro Universitário Internacional</p>
+    <p>Início: 07/2025</p>
+    <p>Conclusão: 07/2028</p>
+
+    <br>
+
+    <p><strong>Excel - Do básico ao avançado</strong></p>
+    <p>Senac Campinas</p>
+    <p>Início: 02/2024</p>
+    <p>Conclusão: 06/2024</p>
+</section>
+
+<!-- PORTFÓLIO -->
+<section id="portfolio">
+    <h1>Portfólio</h1>
+    <p>Não tenho nenhum grande projeto para expor em meu portifólio mas atualmente realizo a ativade extensionista na Uninter. 
+       Eu e minha colega de classe desenvolvemos formulários através do Google forms para realizar cadastro de familias atendidas
+       pela instituição escolhida para implementarmos o projeto.
+    </p>
+
+    <p>Nossa intenção é ajudar a instituição a padronizar e organizar os dados das familias atendidas, através do uso de uma tecnologia
+       simples onde as pessoas que trabalham lá consigam se ambientar com mais facilidade.
+    </p>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+    <h1>Contato</h1>
+
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/natalia-rosa-890110251?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+            Acessar perfil
+        </a>
+    </p>
+
+    <form id="formContato">
+        <input type="text" id="nome" placeholder="Nome">
+        <input type="email" id="email" placeholder="E-mail">
+        <textarea id="mensagem" placeholder="Mensagem"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
