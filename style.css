@@ -27,7 +27,7 @@ nav a {
 
 nav a.ativo {
     background-color: #444;
-    padding: 8px 12px;
+    padding: 10px 15px;
     border-radius: 5px;
 }
 
@@ -39,6 +39,11 @@ section {
 
 .ativa {
     display: block;
+}
+
+section {
+    max-width: 800px;
+    margin: auto;
 }
 
 /* FORMULÁRIO */
